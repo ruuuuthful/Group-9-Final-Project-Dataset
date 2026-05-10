@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data — keep raw data OUT of the repo (download via the notebook instead)
+*.csv
+!sample_*.csv         # allow tiny sample CSVs if you ever add one
+brain_cancer_data.csv
+test_cancer_data.csv
+IHME-GBD_*.csv
+
+# Trained models — too large for Git
+*.joblib
+*.pkl
+optimal_model.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Colab byproducts
+sample_data/
